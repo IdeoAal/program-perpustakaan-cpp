@@ -108,7 +108,7 @@ void pilihanK(vector<buku>& daftarBuku, vector<buku>& pinjamanSaya) {
 int main() {
    vector<buku> daftarBuku = {
        {"01", "Judul1", "Pengarang1", "Penerbit1", 1},
-       {"02", "Judul2", "Pengarang2", "Penerbit2", 0},
+       {"02", "Judul2", "Pengarang2", "Penerbit2", 1},
        {"03", "Judul3", "Pengarang3", "Penerbit3", 1},
        {"04", "Judul4", "Pengarang4", "Penerbit4", 0}
    };
